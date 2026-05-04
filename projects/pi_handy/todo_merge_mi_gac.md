@@ -1,7 +1,7 @@
 # Todo: merge mi_gac to the project
 
 **Created:** 2026-04-17
-**Status:** `pending`
+**Status:** `done`
 **Priority:** `high`
 
 ## Objective

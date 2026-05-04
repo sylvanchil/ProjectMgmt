@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(*)",
+      "Read(*)",
+      "Write(*)",
+      "Edit(*)"
+    ],
+    "additionalDirectories": [
+      "/home/congq/ws/stock/logs/walk_forward"
+    ]
+  }
+}
